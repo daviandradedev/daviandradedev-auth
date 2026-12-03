@@ -47,6 +47,15 @@ export const ssoApps: PortfolioApp[] = [
     },
   },
   {
+    id: "clearsplit",
+    nameKey: "apps.clearsplit",
+    href: appHref(process.env.NEXT_PUBLIC_APP_CLEARSPLIT_URL, "https://clearsplit.daviandrade.dev"),
+    description: {
+      en: "Group bill splitting with static Pix QR codes, cash tracking, and exportable receipts.",
+      pt: "Divisão de contas em grupo com QR Code Pix, pagamentos em espécie e extrato exportável.",
+    },
+  },
+  {
     id: "asebili-student",
     nameKey: "apps.asebiliStudent",
     pair: "asebili",

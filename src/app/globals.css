@@ -1565,6 +1565,13 @@ label.btn-ghost {
   --app-field: #1d4ed8;
 }
 
+.app-card--clearsplit {
+  --app-accent: #141413;
+  --app-ink: #141413;
+  --app-muted: #292524;
+  --app-field: #eab308;
+}
+
 .app-pair {
   --app-accent: #ede9fe;
   --app-ink: #f8fafc;
@@ -1700,6 +1707,21 @@ button.app-pair-half:disabled {
   height: 7.75rem;
   border-radius: 999px;
   transform: none;
+}
+
+.app-card--clearsplit::after {
+  right: -1.4rem;
+  bottom: -1.8rem;
+  width: 7.25rem;
+  height: 7.25rem;
+  border-radius: 1.5rem;
+  border-color: color-mix(in srgb, #141413 18%, transparent);
+  background: color-mix(in srgb, #141413 6%, transparent);
+  transform: rotate(18deg);
+}
+
+.app-card--clearsplit:focus-visible {
+  outline-color: #141413;
 }
 
 button.app-card:disabled {

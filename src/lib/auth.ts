@@ -17,6 +17,7 @@ export const trustedOrigins = [
   toHttpsOrigin(process.env.VERCEL_PROJECT_PRODUCTION_URL),
   "http://localhost:3200",
   "http://localhost:3300",
+  "http://localhost:3400",
   "https://daviandrade.dev",
   "https://www.daviandrade.dev",
   "https://*.daviandrade.dev",
