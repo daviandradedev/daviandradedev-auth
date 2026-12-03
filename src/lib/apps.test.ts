@@ -17,6 +17,7 @@ describe("apps config", () => {
     vi.stubEnv("NEXT_PUBLIC_APP_WORK_SCHEDULE_URL", " ");
     vi.stubEnv("NEXT_PUBLIC_APP_SERIESAHOLIC_URL", "");
     vi.stubEnv("NEXT_PUBLIC_APP_RITEFLOW_URL", "");
+    vi.stubEnv("NEXT_PUBLIC_APP_CLEARSPLIT_URL", "");
     vi.stubEnv("NEXT_PUBLIC_APP_ASEBILI_STUDENT_URL", "");
     vi.stubEnv("NEXT_PUBLIC_APP_ASEBILI_INSTRUCTOR_URL", "");
     vi.stubEnv("NEXT_PUBLIC_APP_PORTFOLIO_URL", " ");
@@ -25,6 +26,7 @@ describe("apps config", () => {
     expect(apps.find((app) => app.id === "work-schedule")?.href).toBe("https://work-schedule.daviandrade.dev");
     expect(apps.find((app) => app.id === "seriesaholic")?.href).toBe("https://seriesaholic.daviandrade.dev");
     expect(apps.find((app) => app.id === "riteflow")?.href).toBe("https://riteflow.daviandrade.dev");
+    expect(apps.find((app) => app.id === "clearsplit")?.href).toBe("https://clearsplit.daviandrade.dev");
     expect(apps.find((app) => app.id === "asebili-student")?.href).toBe("https://asebili-student.daviandrade.dev");
     expect(apps.find((app) => app.id === "asebili-instructor")?.href).toBe("https://asebili-instructor.daviandrade.dev");
     expect(links.find((link) => link.id === "portfolio")?.href).toBe("https://daviandrade.dev");
