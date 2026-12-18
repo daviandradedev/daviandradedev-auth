@@ -56,6 +56,15 @@ export const ssoApps: PortfolioApp[] = [
     },
   },
   {
+    id: "prospector",
+    nameKey: "apps.prospector",
+    href: appHref(process.env.NEXT_PUBLIC_APP_PROSPECTOR_URL, "https://prospector.daviandrade.dev"),
+    description: {
+      en: "Prospecting CRM with Google Maps discovery, site/agency auditing, and manual WhatsApp outreach.",
+      pt: "CRM de prospecção com busca no Google Maps, auditoria de sites/agências e abordagem no WhatsApp.",
+    },
+  },
+  {
     id: "asebili-student",
     nameKey: "apps.asebiliStudent",
     pair: "asebili",

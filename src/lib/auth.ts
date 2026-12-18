@@ -18,6 +18,7 @@ export const trustedOrigins = [
   "http://localhost:3200",
   "http://localhost:3300",
   "http://localhost:3400",
+  "http://localhost:3900",
   "https://daviandrade.dev",
   "https://www.daviandrade.dev",
   "https://*.daviandrade.dev",

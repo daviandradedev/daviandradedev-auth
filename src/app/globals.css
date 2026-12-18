@@ -1582,6 +1582,11 @@ label.btn-ghost {
   --app-field: #eab308;
 }
 
+.app-card--prospector {
+  --app-accent: #ffedd5;
+  --app-field: #c2410c;
+}
+
 .app-pair {
   --app-accent: #ede9fe;
   --app-ink: #f8fafc;
@@ -1732,6 +1737,15 @@ button.app-pair-half:disabled {
 
 .app-card--clearsplit:focus-visible {
   outline-color: #141413;
+}
+
+.app-card--prospector::after {
+  right: -1.6rem;
+  bottom: -1.6rem;
+  width: 7.4rem;
+  height: 7.4rem;
+  border-radius: 999px;
+  transform: none;
 }
 
 button.app-card:disabled {
